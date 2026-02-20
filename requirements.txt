@@ -1,0 +1,15 @@
+setuptools==80.10.2
+langchain==1.2.8
+langgraph==1.0.7
+langchain-openai==1.1.7
+langchain-milvus==0.3.3
+langchain-classic==1.0.1
+milvus-lite==2.5.1
+fastapi==0.128.0
+uvicorn[standard]==0.40.0
+langchain-mcp-adapters==0.1.14
+fastmcp==2.14.5
+locust==2.43.3
+pytest==9.0.2
+pytest-asyncio==1.3.0
+agentevals==0.0.9

@@ -1,0 +1,75 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+.eggs/
+parts/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Type checkers
+.mypy_cache/
+.pyre/
+
+# Virtualenv
+ENV/
+env.bak/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Database files
+*.db
+milvus_example.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Others
+*.swp
+*~
+
+# Python egg
+*.egg
+
+# Lock files
+Pipfile.lock
+poetry.lock
+
+# Coverage / test reports
+coverage.xml
+
+# Optional: local config
+local_settings.py
+
+# End of file
