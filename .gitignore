@@ -51,6 +51,8 @@ env.bak/
 # Database files
 *.db
 milvus_example.db
+*.db.lock
+*approved_reservations.txt
 
 # Jupyter
 .ipynb_checkpoints/
