@@ -272,7 +272,7 @@ async def test_missing_fields_reservation_workflow(chatbot, fake_notify_admin):
     assert reservation.end_date == "2026-02-20 18:00"
 
 @pytest.mark.asyncio
-async def test_reservation_rejection_workflow(chatbot):
+async def test_reservation_rejection_workflow(chatbot, fake_notify_admin):
     thread_id = "thread-1"
     await chatbot.chat(
         thread_id=thread_id,
@@ -323,7 +323,7 @@ async def test_reservation_rejection_workflow(chatbot):
     assert final_evaluation["score"] is True
 
 @pytest.mark.asyncio
-async def test_reservation_approval_workflow(chatbot, fake_mcp_server):
+async def test_reservation_approval_workflow(chatbot, fake_mcp_server, fake_notify_admin):
     thread_id = "thread-1"
     await chatbot.chat(
         thread_id=thread_id,
